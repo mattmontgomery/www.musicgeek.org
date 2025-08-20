@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Video Friday &#8211; MusicGeek.org</title>
+	<atom:link href="http://www.musicgeek.org/wp/topics/musicgeekorg/features/video-friday/feed" rel="self" type="application/rss+xml" />
+	<link>http://www.musicgeek.org/wp</link>
+	<description></description>
+	<lastBuildDate>Fri, 12 Nov 2010 18:06:58 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=5.7.12</generator>
+	<item>
+		<title>Video Friday: Yo La Tengo&#8217;s &#8220;Sugarcube&#8221;</title>
+		<link>http://www.musicgeek.org/wp/2010/11/12/video-friday-yo-la-tengos-sugarcube</link>
+					<comments>http://www.musicgeek.org/wp/2010/11/12/video-friday-yo-la-tengos-sugarcube#respond</comments>
+		
+		<dc:creator><![CDATA[Matthew Montgomery]]></dc:creator>
+		<pubDate>Fri, 12 Nov 2010 18:06:21 +0000</pubDate>
+				<category><![CDATA[Video]]></category>
+		<category><![CDATA[Video Friday]]></category>
+		<guid isPermaLink="false">http://www.musicgeek.org/wp/?p=1464</guid>
+
+					<description><![CDATA[Here&#8217;s a quick Video Friday for you: Yo La Tengo&#8217;s absolutely adorable video for &#8220;Sugarcube&#8221; is exactly what a good music video should be: fun, enduring, and evocative. Yo La Tengo hits the apex of this on all accounts.]]></description>
+										<content:encoded><![CDATA[<p>Here&#8217;s a quick Video Friday for you: Yo La Tengo&#8217;s absolutely adorable video for &#8220;Sugarcube&#8221; is exactly what a good music video should be: fun, enduring, and evocative. Yo La Tengo hits the apex of this on all accounts.</p>
+<p><iframe loading="lazy" width="500" height="375" src="http://www.youtube.com/embed/zDgpQBaziy0?feature=oembed" frameborder="0" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://www.musicgeek.org/wp/2010/11/12/video-friday-yo-la-tengos-sugarcube/feed</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

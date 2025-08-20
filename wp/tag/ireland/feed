@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>ireland &#8211; MusicGeek.org</title>
+	<atom:link href="http://www.musicgeek.org/wp/tag/ireland/feed" rel="self" type="application/rss+xml" />
+	<link>http://www.musicgeek.org/wp</link>
+	<description></description>
+	<lastBuildDate>Wed, 17 Mar 2010 19:37:03 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=5.7.12</generator>
+	<item>
+		<title>PLAYLIST: Not all Irish groups are U2, you know</title>
+		<link>http://www.musicgeek.org/wp/2010/03/17/playlist-not-all-irish-groups-are-u2-you-know</link>
+					<comments>http://www.musicgeek.org/wp/2010/03/17/playlist-not-all-irish-groups-are-u2-you-know#respond</comments>
+		
+		<dc:creator><![CDATA[Matthew Montgomery]]></dc:creator>
+		<pubDate>Wed, 17 Mar 2010 19:37:03 +0000</pubDate>
+				<category><![CDATA[Playlists]]></category>
+		<category><![CDATA[ireland]]></category>
+		<guid isPermaLink="false">http://www.musicgeek.org/wp/?p=1373</guid>
+
+					<description><![CDATA[As it&#8217;s Saint Patrick&#8217;s Day &#8212; and as we&#8217;re all obviously Catholic, we celebrate this religious holiday(!) &#8212; and people&#8217;s attentions are going to be turned toward Ireland, I thought it might be nice to build a playlist with a few of my favorite bands from Ireland. Don&#8217;t worry, none of them are U2. Here [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>As it&#8217;s Saint Patrick&#8217;s Day &#8212; and as we&#8217;re all obviously Catholic, we celebrate this religious holiday(!) &#8212; and people&#8217;s attentions are going to be turned toward Ireland, I thought it might be nice to build a playlist with a few of my favorite bands from Ireland. Don&#8217;t worry, none of them are U2. Here are nine songs from three groups: The High Llamas, God is an Astronaut, and My Bloody Valentine.</p>
+<p>Who are some of your favorite Irish musicians? <a href="http://www.twitter.com/musicgeekorg">Share them with us on Twitter</a> or comment below.</p>
+<div style="width: 500px; height: 487px;"><object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" width="500" height="487" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0"><param name="allowFullScreen" value="true" /><param name="wmode" value="transparent" /><param name="src" value="http://embedr.com/swf/slider/bands-from-ireland-that-arent-u2/500/487/0x7e858c/false/wide" /><param name="allowfullscreen" value="true" /><embed type="application/x-shockwave-flash" width="500" height="487" src="http://embedr.com/swf/slider/bands-from-ireland-that-arent-u2/500/487/0x7e858c/false/wide" wmode="transparent" allowfullscreen="true"></embed></object><a style="background: url(http://embedr.com/img/embedr-custom-video-playlists.gif) repeat scroll 0% 0% transparent; float: right; margin: 0pt; padding: 0pt; outline: medium none; width: 115px; height: 35px; position: relative; top: -35px;" href="http://embedr.com/playlist/bands-from-ireland-that-arent-u2" target="_blank"><span style="display:none;">Build your own custom video playlist at embedr.com</span></a></div>
+<p><span id="more-1373"></span></p>
+<ul>
+<li>My Bloody Valentine &#8211; &#8220;To Here Knows When&#8221; live at the Fuji Rock  Festival &#8217;08</li>
+<li>The High Llamas &#8211; &#8220;Bach Ze&#8221;</li>
+<li>God is an  Astronaut &#8211; &#8220;Infinite Horizons&#8221;</li>
+<li>My Bloody Valentine &#8211; &#8220;Thorn&#8221;  live at the Fuji Rock Festival &#8217;08</li>
+<li>The High Llamas &#8211; &#8220;Nomads&#8221;</li>
+<li>God  is an Astronaut &#8211; &#8220;The End of the Beginning&#8221;</li>
+<li>My Bloody  Valentine interview after winning a Classic Album award</li>
+<li>The High  Llamas &#8211; &#8220;Sun Beats Down&#8221;</li>
+<li>God is an Astronaut &#8211; &#8220;All is  Violent, All is Bright&#8221;</li>
+</ul>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://www.musicgeek.org/wp/2010/03/17/playlist-not-all-irish-groups-are-u2-you-know/feed</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
